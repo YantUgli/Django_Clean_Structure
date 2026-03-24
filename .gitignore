@@ -1,0 +1,87 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# =========================
+
+# Django
+
+# =========================
+
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+
+# Pipenv
+
+# =========================
+
+Pipfile.lock
+
+# =========================
+
+# Virtual Environment
+
+# =========================
+
+venv/
+.env/
+.envrc
+
+# =========================
+
+# VS Code / IDE
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Coverage / Testing
+
+# =========================
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+
+# Migrations (optional)
+
+# =========================
+
+# migrations/
+
+# Uncomment kalau kamu mau ignore migration (biasanya TIDAK disarankan)
